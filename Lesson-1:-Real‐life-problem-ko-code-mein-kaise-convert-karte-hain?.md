@@ -32,26 +32,7 @@ C# mein is information ko represent karne ke liye hum Product class bana sakte h
 `public class Product`
 `{`
     `public int Id { get; set; }`
-
     `public string Name { get; set; } = string.Empty;`
-
     `public decimal Price { get; set; }`
-
     `public int Stock { get; set; }`
 `}`
-
-<html>
-<body>
-<!--StartFragment--><p>Ab samjho ki humne kya kiya.</p><div>
-Code | Real-life meaning
--- | --
-class Product | Product ka blueprint
-int Id | Product ki unique pehchan
-string Name | Product ka naam
-decimal Price | Product ki price
-int Stock | Available quantity
-{ get; set; } | Property ki value read/update karne ke liye
-
-</div><p>Price ke liye <code>decimal</code> use kiya hai, kyunki money calculations mein binary floating-point types, jaise <code>float</code> aur <code>double</code>, se bachna generally better hota hai.</p><!--EndFragment-->
-</body>
-</html>
