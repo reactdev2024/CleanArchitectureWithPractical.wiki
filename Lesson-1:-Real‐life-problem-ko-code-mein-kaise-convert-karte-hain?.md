@@ -10,7 +10,7 @@ Shop owner ko system se ye kaam karwane hain:
 4. Order database mein save ho.
 5. Customer ko order confirmation mile.
 Abhi ye simple business problem hai. Lekin ise implement karne ke liye humein kai concepts ki zaroorat hogi.
-Step 2 — Application ke parts samjho
+## Step 2 — Application ke parts samjho
 
 <img width="766" height="396" alt="image" src="https://github.com/user-attachments/assets/d0af2eaf-cc2e-4ac4-9e0e-6a75a7b25f49" />
 
@@ -21,7 +21,8 @@ Ye hamare application ka initial flow hai.
 - Service layer: Business rules rakhti hai, jaise order ka total calculate karna.
 - SQL Server: Products aur orders ko persist karta hai.
 Important: Hum har jagah direct database query nahi likhenge. Pehle responsibilities samjhenge, phir sahi jagah par code rakhenge.
-Step 3 — Pehla concept: C# class aur object
+
+## Step 3 — Pehla concept: C# class aur object
 Database banane se pehle socho ki ek product ke paas kya information hoti hai:
 - Product ID
 - Product Name
@@ -29,10 +30,11 @@ Database banane se pehle socho ki ek product ke paas kya information hoti hai:
 - Available Stock
 C# mein is information ko represent karne ke liye hum Product class bana sakte hain.
 
-public class Product
-{
-    public int Id { get; set; }
-    public string Name { get; set; } = string.Empty;
-    public decimal Price { get; set; }
-    public int Stock { get; set; }
-}
+<img width="381" height="234" alt="image" src="https://github.com/user-attachments/assets/79beffe4-659f-43eb-995b-5225be6670fc" />
+
+## Step 4 — Class se object kaise banta hai?
+Class blueprint hai. Object us blueprint se banaya gaya actual product hai.
+
+<img width="268" height="236" alt="image" src="https://github.com/user-attachments/assets/37e8686e-0b87-4c41-a081-05c27a3d4d55" />
+
+Output:
