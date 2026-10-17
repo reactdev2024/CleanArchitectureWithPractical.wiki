@@ -32,3 +32,14 @@ Ek real business application ko requirements se lekar database, backend, fronten
 
 ## **Hamara main practical project: SmartShop**
 Hum ek hi project ko dheere-dheere basic application se enterprise-style system mein convert karenge. Har naya concept isi project mein implement hoga, taaki tumhe pata chale ki real company mein uska use kyun hota hai.
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/708e25f8-2672-498b-abbc-dedbf8117746" />
+
+Is project mein hum ye features banayenge:
+- Product management — products add, update, delete aur search.
+- Customer management — customer registration aur profiles.
+- Order management — orders create karna aur order status track karna.
+- Inventory — stock manage karna.
+- Notifications — order confirm hone par message bhejna.
+- Admin dashboard — products, orders aur reports manage karna.
+Baad mein isi project ko microservices mein divide karenge aur Azure par deploy karenge.
