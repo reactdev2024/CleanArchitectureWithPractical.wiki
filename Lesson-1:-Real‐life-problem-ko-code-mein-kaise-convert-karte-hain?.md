@@ -28,7 +28,7 @@ Database banane se pehle socho ki ek product ke paas kya information hoti hai:
 - Price
 - Available Stock
 C# mein is information ko represent karne ke liye hum Product class bana sakte hain.
-
+`
 public class Product
 {
     public int Id { get; set; }
@@ -38,4 +38,4 @@ public class Product
     public decimal Price { get; set; }
 
     public int Stock { get; set; }
-}
+}`
