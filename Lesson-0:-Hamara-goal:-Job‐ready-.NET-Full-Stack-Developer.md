@@ -18,3 +18,17 @@ Goal: Frontend aur doosre applications ko APIs provide karna.
 ## **Phase 4 — SQL Server & Entity Framework Core**
 Database design, relationships, DbContext, migrations, LINQ queries, tracking, transactions, indexes aur performance.
 Goal: Database ke saath efficiently kaam karna.
+
+## **Phase 5 — Clean Architecture**
+Domain, Application, Infrastructure, Presentation/API, repository pattern where appropriate, service layer, SOLID, unit testing aur integration testing.
+Goal: Maintainable, testable aur professional code likhna.
+
+## **Phase 6 — Azure & Microservices**
+Azure Key Vault, Azure Functions, Azure Service Bus, logging, global exception handling, Docker, microservices communication, retries, monitoring aur deployment.
+Goal: Production-style distributed applications banana.
+
+## **Phase 7 — Full Stack Capstone Project**
+Ek real business application ko requirements se lekar database, backend, frontend, cloud deployment aur testing tak complete karenge.
+
+## **Hamara main practical project: SmartShop**
+Hum ek hi project ko dheere-dheere basic application se enterprise-style system mein convert karenge. Har naya concept isi project mein implement hoga, taaki tumhe pata chale ki real company mein uska use kyun hota hai.
